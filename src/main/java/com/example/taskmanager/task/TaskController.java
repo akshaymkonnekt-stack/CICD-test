@@ -19,6 +19,8 @@ public class TaskController {
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
     public Task create(@Valid @RequestBody CreateTaskRequest request) {
+    	String input = null;
+    	//input = input.toString();
         return service.create(request.title());
     }
 
